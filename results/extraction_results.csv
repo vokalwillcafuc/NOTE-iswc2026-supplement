@@ -1,0 +1,14 @@
+Group,Method,Precision,Recall,F1,SCR,SVR,RMR
+Sequence-labeling baselines,BiLSTM,0.6538,0.5638,0.6055,-,-,-
+,CRF,0.5996,0.5204,0.5572,-,-,-
+,BiLSTM-CRF,0.637,0.657,0.6468,-,-,-
+,CNN-CRF,0.5534,0.5197,0.536,-,-,-
+,BERT-CRF,0.5379,0.536,0.5369,-,-,-
+,BiGRU-CRF,0.609,0.5426,0.5739,-,-,-
+,CNN-BiLSTM-CRF,0.631,0.541,0.5825,-,-,-
+Prompt constraint variants,No schema,0.2662,0.2444,0.2549,0.1786,0.0186,0.3212
+,No prompt,0.6757,0.6953,0.6853,0.9743,0.01,0.8681
+,NoFT (zero-shot),0.3718,0.4876,0.4219,0.6457,0.0029,0.744
+,NoFT (few-shot),0.3974,0.4715,0.4313,0.8814,0.0071,0.7011
+External LLM,DeepSeek API,0.8797,0.8768,0.8783,0.9893,0.01,0.9507
+Full setting,NOTE,0.899,0.9116,0.9053,0.9976,0.0014,0.9737

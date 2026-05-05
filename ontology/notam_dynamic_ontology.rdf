@@ -1,0 +1,1213 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/vokalwill/ontologies/2026/2/untitled-ontology-12/"
+     xml:base="http://www.semanticweb.org/vokalwill/ontologies/2026/2/untitled-ontology-12/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#affects -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#affects">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Procedure"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#belongsTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#belongsTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Runway"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#concernsObject -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeA"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivity"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Apron"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Facility"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Navaid"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingStand"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Procedure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Runway"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Taxiway"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasConstraint -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasConstraint">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#WeatherObservationEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasEvent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasEvent">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeA"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeB"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeC"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasParameter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasParameter">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasReason -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasReason">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalReason"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasReference -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasReference">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ReferenceDocument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasASDA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasASDA">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasActivityType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasActivityType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasAllocationPolicyText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasAllocationPolicyText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasAltitudeUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasAltitudeUnit">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasUnit"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#AltitudeConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasBrakingActionText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasBrakingActionText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasCenterCoordinate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasCenterCoordinate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#SpatialArea"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasChannelValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasChannelValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Channel"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasClimbAltitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasClimbAltitude">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasClimbGradient -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasClimbGradient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasContaminationText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasContaminationText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasDateTimeValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasDateTimeValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#TimeConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasDeicingText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasDeicingText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeicingTreatment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasEquipmentRequirementText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasEquipmentRequirementText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasFrequencyUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasFrequencyUnit">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasUnit"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Frequency"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasFrequencyValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasFrequencyValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Frequency"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasGroundEquipmentText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasGroundEquipmentText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#GroundEquipment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkExtentText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkExtentText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkPositionText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkPositionText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasGroundWorkType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasIdentifier -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasIdentifier">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Apron"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Facility"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Navaid"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingStand"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Procedure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Runway"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Taxiway"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasLDA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasLDA">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasLowerAltitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasLowerAltitude">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#AltitudeConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasMinimumsText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasMinimumsText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasName">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Facility"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Navaid"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Procedure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureTransition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasNavaidImpactText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasNavaidImpactText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasObservationTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasObservationTime">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDateTimeValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#WeatherObservationEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasObstacleText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasObstacleText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasSafetyRemarkText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasSafetyRemarkText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasStatusText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasStatusText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasSurfaceConditionCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasSurfaceConditionCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasTODA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasTODA">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasTORA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasTORA">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AffectedSegment"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ContactInfo"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#LocationDescription"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#OperationalReason"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ReferenceDocument"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RestrictionException"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RouteImpact"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#SpatialArea"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasTimeConstraintText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasTimeConstraintText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#TimeConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasUnit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasUpperAltitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasUpperAltitude">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasNumericValue"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#AltitudeConstraint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#hasWeatherText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#hasWeatherText">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasDescriptionText"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#WeatherObservationEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AerodromeStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Aerodrome"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#AffectedSegment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AffectedSegment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivityEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#AirspaceActivity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#AltitudeConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#AltitudeConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Apron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Apron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ApronStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Apron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Channel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Channel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ContactInfo -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ContactInfo">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasASDA"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasLDA"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasTODA"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasTORA"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#DeicingTreatment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#DeicingTreatment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Facility -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Facility">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#FacilityServiceEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Facility"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Frequency -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Frequency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#GroundEquipment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#GroundEquipment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#GroundWorkActivityEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#LocationDescription -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#LocationDescription">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasEvent"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeA -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeA">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeB"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeC"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeB -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeB">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeC"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeC -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeC">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeD">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeF">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NOTAM_TypeG">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#NOTAMNotice"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Navaid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Navaid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#NavaidStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Navaid"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#OperationalReason -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#OperationalReason">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Reason"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Parameter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingRestrictionEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ParkingStand"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ParkingStand -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ParkingStand">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Procedure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Procedure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasParameter"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureTransition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Procedure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ProcedureTransition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ProcedureTransition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Reason -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Reason"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Reference -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Reference"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#ReferenceDocument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#ReferenceDocument">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Reference"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Restriction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#RestrictionException -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RestrictionException">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#RouteImpact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RouteImpact">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Runway -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Runway">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayObservationEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasParameter"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Runway"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#RunwayStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#hasParameter"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#DeclaredDistance"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Runway"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#SpatialArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#SpatialArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#SurfaceCondition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Parameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#Taxiway -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#Taxiway">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TaxiwayStatusEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#concernsObject"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Taxiway"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#TimeConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#TimeConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#Restriction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/notam-dynamic-ontology#WeatherObservationEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/notam-dynamic-ontology#WeatherObservationEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/notam-dynamic-ontology#OperationalEvent"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

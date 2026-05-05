@@ -1,0 +1,64 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local configuration
+config.yaml
+.env
+*.env
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Sensitive files
+API.xlsx
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Raw or restricted data
+dataset.xlsx
+New_50000_results.xlsx
+dispatcher.csv
+ALL.xlsx
+SDA_Q_CODE.xlsx
+final_NOTAM.xlsx
+raw_data/
+private_data/
+restricted_data/
+
+# Generated files
+rdf_output/
+outputs/
+tmp/
+temp/
+
+# Model checkpoints and large model files
+checkpoints/
+models/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# Local experiment artifacts
+wandb/
+runs/
+lightning_logs/
